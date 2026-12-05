@@ -25,7 +25,7 @@ Moodle removed its Memcached store in 4.2 ([MDL-77161](https://moodle.atlassian.
 
 - Moodle 4.5 to 5.3.
 - The PHP `memcached` extension (not `memcache`) on every web server.
-- Memcached 1.4 or later.
+- Memcached server (tested with 1.6).
 
 ## Set up
 
