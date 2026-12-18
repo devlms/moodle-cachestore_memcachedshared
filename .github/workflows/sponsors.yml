@@ -18,7 +18,7 @@ jobs:
       - name: Refresh the sponsors section
         run: |
           component=$(sed -n "s/.*\$plugin->component *= *'\([a-z0-9_]*\)'.*/\1/p" version.php)
-          curl -fsS "https://devlms.com/api/sponsors/${component}.md" -o "$RUNNER_TEMP/sponsors.md"
+          curl -fsS --retry 4 --retry-all-errors --retry-delay 30 --connect-timeout 20 "https://devlms.com/api/sponsors/${component}.md" -o "$RUNNER_TEMP/sponsors.md"
           python3 - "$RUNNER_TEMP/sponsors.md" <<'PY'
           import re, sys
           block = open(sys.argv[1], encoding="utf-8").read().strip()
