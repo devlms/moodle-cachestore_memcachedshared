@@ -22,6 +22,7 @@ global $CFG;
 require_once($CFG->dirroot . '/cache/tests/fixtures/stores.php');
 require_once($CFG->dirroot . '/cache/stores/memcachedshared/lib.php');
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\cachestore_memcachedshared::class)]
 /**
  * Core's shared cache store tests, run against this store.
  *

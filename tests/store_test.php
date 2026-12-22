@@ -24,6 +24,7 @@ defined('MOODLE_INTERNAL') || die();
 global $CFG;
 require_once($CFG->dirroot . '/cache/stores/memcachedshared/lib.php');
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\cachestore_memcachedshared::class)]
 /**
  * Tests for the shared Memcached cache store, against real Memcached servers.
  *
